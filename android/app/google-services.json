@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "814313614201",
+    "project_id": "growplantation-f3609",
+    "storage_bucket": "growplantation-f3609.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814313614201:android:88884998c82625f6125da8",
+        "android_client_info": {
+          "package_name": "com.example.grow_plantation3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvVCRuN_icjxMmpRLXSjeHBMD0Rqb8phE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

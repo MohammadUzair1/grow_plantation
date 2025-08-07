@@ -1,0 +1,2 @@
+/Users/uzair/Downloads/grow_plantation/android/app/.cxx/RelWithDebInfo/45g1m517/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/uzair/Downloads/grow_plantation/android/app/.cxx/RelWithDebInfo/45g1m517/arm64-v8a/CMakeFiles/rebuild_cache.dir
